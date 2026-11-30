@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 
 const GOOGLE_FORM_URL =
-  "https://docs.google.com/forms/d/e/1FAIpQLSeSe2d11R1D9cL4oi-VzWrhdUt_8n7yBai-l6-PpRMQbdNkyw/viewform?usp=header";
+  "https://docs.google.com/forms/d/e/1FAIpQLSddzGIQRMVKsf_CG-E_T-oxodbFBMvvfFuseaXxvGeVJOItlw/viewform?usp=dialog";
 
 const ALADDIN_PAYMENT_URL = "https://www.aladdin.ie/p/5552535895015424";
 
