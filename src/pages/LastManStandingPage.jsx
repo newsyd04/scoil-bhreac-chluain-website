@@ -152,10 +152,10 @@ const LastManStanding = () => {
       <div className="max-w-5xl mx-auto">
         <header className="mb-10">
           <h1 className="text-4xl font-extrabold text-[#1C2E5A] mb-3">
-            National League Last Man Standing 2026
+            National League Last Man Standing 2027
           </h1>
           <p className="text-lg text-gray-700">
-            Starting <span className="font-semibold">Saturday January 24th 2026</span> – in aid of{" "}
+            Starting <span className="font-semibold">Saturday January 24th 2027</span> – in aid of{" "}
             <span className="font-semibold">Scoil Bhreac Chluain, Annascaul</span>.
           </p>
 
