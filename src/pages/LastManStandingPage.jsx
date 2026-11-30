@@ -191,7 +191,7 @@ const LastManStanding = () => {
                 aria-hidden="true"
               />
               <p className="text-sm text-gray-500">Selections Due</p>
-              <p className="text-2xl font-bold text-gray-900">Jan 22nd 2026</p>
+              <p className="text-2xl font-bold text-gray-900">Jan 22nd 2027</p>
             </div>
           </div>
 
@@ -263,7 +263,7 @@ const LastManStanding = () => {
             {embedForm ? (
               <div className="rounded-lg overflow-hidden border border-gray-200">
                 <iframe
-                  title="Last Man Standing 2026 Entry Form"
+                  title="Last Man Standing 2027 Entry Form"
                   src={embedUrl}
                   className="w-full"
                   style={{ height: "min(1100px, 85vh)" }}
