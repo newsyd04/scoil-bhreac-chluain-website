@@ -156,7 +156,7 @@ const LastManStanding = () => {
             National League Last Man Standing 2027
           </h1>
           <p className="text-lg text-gray-700">
-            Starting <span className="font-semibold">Saturday January 23th 2027</span> – in aid of{" "}
+            Starting <span className="font-semibold">Saturday January 23rd 2027</span> – in aid of{" "}
             <span className="font-semibold">Scoil Bhreac Chluain, Annascaul</span>.
           </p>
 
